@@ -191,7 +191,7 @@ function server(config, run = remote, folder = __dirname) {
         );
         res.setHeader("Content-Type", "text/html; charset=utf-8");
         return res.end(
-          '<!doctype html><html lang="zh-CN" data-work-release="5"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>氢研 · 可研报告工作台</title><style>' +
+          '<!doctype html><html lang="zh-CN" data-work-release="5"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>氢研 · 氢能可研报告工作台</title><style>' +
             css +
             '</style><body><div id="root"></div><script type="module" nonce="' +
             nonce +

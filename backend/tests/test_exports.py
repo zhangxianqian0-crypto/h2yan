@@ -85,6 +85,8 @@ def test_current_word_and_recovery(client, tmp_path):
         and "attachment" in r.headers["content-disposition"]
     )
     doc = Document(BytesIO(r.content))
+    assert doc.core_properties.author == "氢研 · 氢能可研报告工作台"
+    assert doc.core_properties.last_modified_by == doc.core_properties.author
     assert doc.paragraphs[0].style.name == "Title"
     assert len([p for p in doc.paragraphs if p.style.name == "Heading 1"]) == 9
     assert len([p for p in doc.paragraphs if p.style.name == "Heading 2"]) == sum(

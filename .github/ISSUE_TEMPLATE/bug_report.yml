@@ -1,0 +1,46 @@
+name: 使用问题
+description: 用虚构项目描述遇到的问题
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        本页面公开可见。请勿提交邀请码、密钥、Cookie、原始日志或真实报告。
+        如果涉及越权、数据泄露等问题，请走[私密安全反馈](https://github.com/zhangxianqian0-crypto/h2yan/security/advisories/new)。
+  - type: dropdown
+    id: workspace
+    attributes:
+      label: 在哪里遇到问题？
+      options:
+        - 本机文字工作台
+        - 资料工作台
+        - 自建云端工作台
+        - 安装或启动
+        - 文档或其他
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 使用环境
+      placeholder: macOS 版本、浏览器版本和项目提交号
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: 例如，新建虚构项目，生成大纲，修改第一章小节后点击保存，再刷新页面。
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: 实际看到的结果
+      description: 只写已脱敏的页面提示，不要上传报告或登录截图。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果
+    validations:
+      required: true

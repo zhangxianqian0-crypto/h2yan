@@ -8,7 +8,7 @@ export const metadata = {
   icons: {
     icon: { url: "/hydrogen-h.svg", type: "image/svg+xml", sizes: "any" },
   },
-  title: "氢研 · 氢能项目可行性研究",
+  title: "氢研 · 氢能可研报告工作台",
   description: "编写、审阅和导出氢能项目可研报告",
 };
 export default function Root({ children }: { children: React.ReactNode }) {

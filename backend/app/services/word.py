@@ -57,7 +57,7 @@ def render(data: FullText) -> bytes:
     page.header_distance = page.footer_distance = Mm(12)
     props = doc.core_properties
     props.title = data.report_title or data.info.name + "可行性研究报告"
-    props.author = "氢能可研报告生成助手"
+    props.author = "氢研 · 氢能可研报告工作台"
     props.comments = ""
     props.last_modified_by = props.author
     for name, size, color, before, after in [

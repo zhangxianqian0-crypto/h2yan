@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 私密报告安全问题
+    url: https://github.com/zhangxianqian0-crypto/h2yan/security/advisories/new
+    about: 权限、凭据或隐私问题请单独提交，避免公开敏感信息。

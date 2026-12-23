@@ -10,7 +10,7 @@ export default function Login() {
     [busy, setBusy] = useState(false);
   useEffect(() => {
     if (location.search.includes("expired")) {
-      document.title = "请登录 · 氢研";
+      document.title = "请登录 · 氢研 · 氢能可研报告工作台";
       const notice = document.querySelector<HTMLElement>("#expired");
       if (notice) notice.hidden = false;
     }
