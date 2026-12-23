@@ -1,21 +1,64 @@
-# 氢研 · 氢能可研报告工作台
+<p align="center"><img src="./frontend/public/hydrogen-h.svg" width="66" alt="氢研标志"></p>
 
-从一段项目描述开始，先校对九章大纲，再逐章撰写、核对引用、修订和导出 Word。大纲可以直接编辑，单章可以独立重写，修改一处无需重新生成整份报告。
+<h1 align="center">氢研 · 氢能可研报告工作台</h1>
 
-![氢研工作台，含新建报告输入区和最近报告列表](./workbench.png)
+<p align="center">先改大纲，再逐章撰写。研究员可以核对引用、比较版本，最后导出可编辑的 Word 初稿。</p>
 
-## 写一份报告
+<p align="center">
+  <a href="https://github.com/zhangxianqian0-crypto/h2yan/actions/workflows/ci.yml"><img alt="自动化检查" src="https://github.com/zhangxianqian0-crypto/h2yan/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+  <img alt="Python 3.12" src="https://img.shields.io/badge/Python-3.12-306998">
+  <img alt="Node.js 24 或 26" src="https://img.shields.io/badge/Node.js-24%20%2F%2026-40773d">
+  <img alt="本机推理 Ollama" src="https://img.shields.io/badge/Ollama-本机推理-007d75">
+</p>
 
-1. 在「新建报告」填写项目名称、地点、建设规模和技术路线。信息暂缺时可以先存为草稿。
-2. 点击「生成报告」，确认后检查提取的项目信息。修改章节标题，增删或调整小节，保存大纲。
-3. 确认大纲后逐章撰写。可手动修订、查看历史版本，或只重试需要调整的章节。
-4. 打开「预览全文与导出」。可直接导出 Word，也可先查看优化建议，核对后再替换原文。
+<p align="center">
+  <a href="./docs/WALKTHROUGH.md"><strong>看一份报告如何生成</strong></a> ·
+  <a href="#start">快速安装</a> ·
+  <a href="./docs/FAQ.md">常见问题</a> ·
+  <a href="./PRIVACY.md">数据与隐私</a> ·
+  <a href="https://github.com/zhangxianqian0-crypto/h2yan/issues/new/choose">反馈问题</a>
+</p>
 
-**示例输入**
+[![氢研的大纲编辑页，左侧核对项目资料，右侧逐项修改章节与小节](./docs/assets/edit.png)](./docs/WALKTHROUGH.md)
 
-> 虚构项目。宁夏某工业园区拟建设风光互补制氢站，采用碱性电解水制氢，计划年产绿氢 2,000 吨，供园区就近使用。请比较绿电供应方案，列出需要核实的用水条件、设备利用小时数和下游用氢需求。
+## 氢研适合谁
 
-报告是待审核的初稿。技术参数、政策依据、投资测算和引用原文需要由研究人员复核。
+氢研面向编写和审阅氢能项目可行性研究报告的研究员。以园区绿氢项目为例，初稿里笼统的「项目概况」可以改成「园区绿电供应与用氢需求核查」。保存小节就能继续写，改标题无需再请求一次模型。
+
+| 工作环节 | 你能做什么 |
+| --- | --- |
+| 整理需求 | 描述项目地点、规模和技术路线，存成草稿，核对提取结果 |
+| 修订大纲 | 保留九章结构，编辑标题，增删或调整章内小节的顺序 |
+| 撰写与复核 | 确认大纲后逐章生成，单独重写某一章，查看历史版本 |
+| 资料溯源 | 在资料工作台关联文件，从引用返回原文，核对依据 |
+| 审阅与交付 | 比较优化建议，选择是否采纳，预览全文并导出 Word |
+
+> [!TIP]
+> 想先了解效果？[图文演示](./docs/WALKTHROUGH.md)可以直接在 GitHub 阅读，无需登录工作台。截图来自虚构项目，示例中的数据和判断不可作为工程依据。
+
+## 选哪个工作台
+
+| 能力 | 本机文字工作台 | 资料工作台 | 自建云端工作台 |
+| --- | --- | --- | --- |
+| 适用场景 | 先用一段文字试写 | 有参考资料，需要逐项核对 | 受邀成员跨设备访问 |
+| 大纲修订、分章写作、Word | 支持 | 支持 | 支持 |
+| 关联资料与知识问答 | 不支持 | 支持 | 不支持 |
+| 生成方式 | 本机 Qwen3 | 关联资料用本机模型，未关联时可确认使用 AIHubMix | 任务由部署方的模型设备处理 |
+| 保存位置 | 本机独立目录 | 本机数据库与文件目录 | 部署方的 PostgreSQL 数据库 |
+| 如何开始 | [本机启动](#start) | [启用资料工作台](#library) | [部署说明](./scripts/cloud_workspace/README.md) |
+
+建议先运行本机文字工作台，不需要外部模型密钥。自建云端版本需要独立的数据库、HTTPS 服务和模型设备，仓库没有共享在线账号。
+
+<details>
+<summary><strong>复制一段虚构项目描述试写</strong></summary>
+
+> 项目名称：澄湾园区绿氢示范项目，客户：澄湾能源研究院，建设地点为宁夏，拟采用碱性电解水制氢，计划年产绿氢两千吨。拟在园区就近消纳，需核实绿电供应和用水条件。以上为虚构项目。
+
+点击「生成报告」并确认。先核对项目名称、客户、地点、规模和技术路线，再点「编辑大纲」。确认大纲后将锁定该版本并开始写作。报告为待审核的初稿，交付前请复核原始资料、技术参数、政策依据和投资测算。
+
+</details>
+
+<a id="start"></a>
 
 ## 在自己的电脑运行
 
@@ -50,6 +93,8 @@ python scripts/internal_preview.py --build
 
 这个模式只处理文字，使用本机模型，不需要外部 API 密钥。草稿、报告和邀请码保存在 `data/internal-preview/`。在第一个终端按 Control+C 停止，下次运行 `python scripts/internal_preview.py` 即可。更新前端源码后请重新加上 `--build`。
 
+<a id="library"></a>
+
 ### 3. 使用资料库和团队角色（可选）
 
 有资料需要检索、引用或问答时，启动独立的资料工作台。
@@ -64,6 +109,15 @@ python scripts/workspace.py --open
 - 在知识库中上传资料并关联到报告，检索和写作使用本机 BGE-M3 和 Qwen3。
 - 未关联资料时，资料工作台可使用 AIHubMix。需要此功能时运行 `python scripts/configure.py --aihubmix`，按提示输入个人密钥。它只写入 `backend/.env`。请核对页面上的发送内容、跨境处理和费用后再确认，实际费用以服务商账单为准。
 - 仅需本机文字生成时请使用 3012 端口。两个启动脚本均仅监听本机地址。不要将数据库、资料、报告、日志、邀请码或环境配置提交到代码仓库。
+
+## 项目文档
+
+| 想了解的内容 | 入口 |
+| --- | --- |
+| 先看产品 | [图文演示](./docs/WALKTHROUGH.md) · [空白工作台](./workbench.png) · [常见问题](./docs/FAQ.md) |
+| 理解实现 | [生成流程和系统架构](./docs/ARCHITECTURE.md) · [云端适配器](./scripts/cloud_workspace/README.md) |
+| 管理资料 | [数据位置、传输与备份](./PRIVACY.md) · [安全问题反馈](./SECURITY.md) |
+| 参与改进 | [路线图](./docs/ROADMAP.md) · [贡献指南](./CONTRIBUTING.md) · [行为准则](./CODE_OF_CONDUCT.md) · [第三方组件](./THIRD_PARTY_NOTICES.md) |
 
 ## 代码与验证
 
