@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>氢能可研报告生成助手</title>
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/ui.js"></script><script defer src="/static/exports.js"></script><script defer src="/static/chapters.js"></script>
+<script defer src="/static/outline.js"></script>
+</head>
+<body>
+<header><div class="wrap"><b>H₂</b>氢能可研报告生成助手</div></header>
+<main class="wrap">
+<div id="home">
+<section>
+<h1>新建报告</h1>
+<form id="create" autocomplete="off">
+<textarea id="description" aria-label="项目描述" required maxlength="2000" spellcheck="false" placeholder="用一段话描述项目：项目名称、客户、技术特点、规模、地点等"></textarea>
+<div class="fields">
+<input id="reportName" aria-label="报告名称（选填）" maxlength="120" spellcheck="false" placeholder="报告名称（可不填，默认取项目名称）">
+<button id="start" class="primary" type="submit">创建报告</button>
+</div>
+<div class="row hint"><span id="notice" role="status">自填项目仅保存在本机。</span><span id="count">0 / 2000</span></div>
+</form>
+</section>
+<section>
+<div class="row"><h2>我的报告</h2><button class="text" id="refresh">刷新</button></div>
+<div id="recent">正在加载…</div>
+<button id="more" class="text" hidden>查看更多报告</button>
+</section>
+</div>
+<section id="paper" hidden>
+<div class="row"><button id="back" class="text">← 返回我的报告</button><button id="reload" class="text">刷新</button></div>
+<div class="row title"><h1 id="title"></h1><button id="download" class="text" hidden>下载大纲 ↓</button></div>
+<div id="status" role="status"></div>
+<div id="chapterPanel" hidden></div><div id="content"></div>
+</section>
+</main></body></html>

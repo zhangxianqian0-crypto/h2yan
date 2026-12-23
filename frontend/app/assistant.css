@@ -1,0 +1,166 @@
+.editorStrip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 12px 0 18px;
+}
+.editorStrip > small,
+.assistantPanel small {
+  color: #526968;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.editorStrip > .secondary {
+  font-size: 14px;
+  min-height: 40px;
+  padding: 8px 13px;
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  color: #055f56;
+  border-color: #bedad6;
+}
+.manualCopy {
+  width: 100%;
+  height: 42dvh;
+  padding: 12px;
+  border: 1px solid var(--edge);
+}
+.selectionTools {
+  position: fixed;
+  z-index: 40;
+  bottom: max(24px, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #07463f;
+  color: white;
+  box-shadow: 0 6px 24px #001f1940;
+  white-space: nowrap;
+}
+.selectionTools button {
+  min-width: 76px;
+  min-height: 48px;
+  padding: 10px 18px;
+}
+.selectionTools button:hover,
+.selectionTools button:focus-visible {
+  background: #09786a;
+}
+dialog:has(.assistantPanel) {
+  margin: 0 0 0 auto;
+  height: 100dvh;
+  max-height: 100dvh;
+  width: min(520px, 100%);
+  max-width: 100%;
+  border-radius: 16px 0 0 16px;
+  padding: 0;
+  overflow: auto;
+}
+dialog:has(.assistantPanel) > .between {
+  padding: 18px 24px;
+  background: white;
+  position: sticky;
+  top: 0;
+  border-bottom: 1px solid var(--edge);
+  z-index: 1;
+}
+.assistantPanel {
+  padding: 22px 24px 42px;
+  overflow-wrap: anywhere;
+  font-size: 15px;
+  line-height: 1.75;
+  color: #2e4746;
+}
+.assistantPanel form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  border-radius: 12px;
+  background: #f2f7f6;
+  padding: 16px;
+  margin-bottom: 18px;
+}
+.assistantPanel label {
+  font-weight: 650;
+  color: var(--ink);
+}
+.assistantPanel textarea {
+  border: 1px solid #b6cec9;
+  background: white;
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 16px;
+  resize: vertical;
+}
+.assistantPanel form button {
+  margin-left: auto;
+  min-height: 40px;
+}
+.assistantPanel .actions {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.suggestion {
+  border-top: 1px solid var(--edge);
+  padding: 14px 0;
+}
+.suggestion summary {
+  cursor: pointer;
+  font-weight: 650;
+  color: var(--teal);
+  padding: 6px 0;
+}
+.suggestion p,
+.suggestion strong {
+  white-space: pre-wrap;
+  margin: 10px 0;
+}
+.suggestion .textbtn {
+  white-space: normal;
+  text-align: left;
+}
+.revisionPair {
+  margin: 18px 0;
+}
+.revisionPair h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.6;
+}
+.revisionPair p {
+  color: #544c45;
+  background: #f7f5f2;
+  border-radius: 8px;
+  padding: 12px;
+}
+.revisionPair p:last-child {
+  background: #e9f6f0;
+  color: #124d43;
+}
+.revisionPair b {
+  font-size: 13px;
+  display: block;
+  margin-bottom: 4px;
+}
+@media (max-width: 600px) {
+  .assistantPanel {
+    padding: 16px 16px 36px;
+  }
+  .editorStrip {
+    gap: 8px;
+  }
+  .editorStrip > .secondary {
+    padding: 7px 10px;
+    min-height: 44px;
+  }
+  .assistantPanel .actions button {
+    padding-inline: 10px;
+  }
+}

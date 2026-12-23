@@ -1,0 +1,287 @@
+.kb {
+  margin: 0 auto;
+  padding: 42px 0 72px;
+  max-width: 980px;
+  color: var(--ink);
+}
+.kb header,
+.kbTitle,
+.kb form,
+.kbRows article,
+.chooseRefs,
+.refLink,
+.refPicker a,
+.sourcePanel h3,
+.refPicker label,
+.uploadJob {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.kb header {
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+.kb h1 {
+  font-size: 30px;
+  letter-spacing: -0.02em;
+  font-weight: 650;
+}
+.kb header p,
+.refPicker p,
+.sourcePanel small,
+.kbBlank,
+.kb small {
+  font-size: 14px;
+  color: var(--gray);
+  line-height: 1.7;
+}
+.kb header .secondary {
+  white-space: nowrap;
+}
+.dropFiles {
+  width: 100%;
+  display: grid;
+  place-items: center;
+  gap: 8px;
+  border: 1.5px dashed #8abdb3;
+  border-radius: 15px;
+  padding: 32px 16px;
+  background: #f5fbfa;
+}
+.dropFiles strong,
+.dropFiles svg,
+.chooseRefs,
+.refPicker a,
+.refLink,
+.kbHit strong,
+.kbRows svg,
+.sourcePanel svg {
+  color: #007365;
+}
+.dropFiles:hover,
+.dropFiles.hover,
+.kbHit:hover,
+.refPicker label:hover {
+  background: #e9f6f3;
+}
+.uploadJob {
+  margin-top: 10px;
+  overflow-wrap: anywhere;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+.uploadJob progress {
+  accent-color: var(--teal);
+  max-width: 100%;
+}
+.kbTitle {
+  margin: 32px 0 14px;
+}
+.kbTitle h2 {
+  font-size: 20px;
+  font-weight: 600;
+  flex: 1;
+}
+.kbTitle small {
+  background: #eff2f1;
+  padding: 2px 8px;
+  border-radius: 7px;
+}
+.kb form,
+.refPicker input[type="search"] {
+  border: 1px solid #d1dddb;
+  border-radius: 11px;
+  padding: 6px 7px 6px 15px;
+  background: white;
+  margin: 8px 0 16px;
+  width: 100%;
+}
+.kb form input {
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+}
+.kb form .primary {
+  min-height: 36px;
+  padding: 7px 18px;
+  font-size: 14px;
+}
+.kbRows,
+.kbHit {
+  background: white;
+  border-radius: 14px;
+  border: 1px solid var(--edge);
+}
+.kbRows article,
+.kbHit {
+  padding: 18px 21px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.kbRows article + article {
+  border-top: 1px solid #edf1f0;
+}
+.kbRows article > div {
+  flex: 1;
+  min-width: 0;
+}
+.kbRows h3,
+.sourcePanel h3 {
+  font-size: 16px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.kbRows small {
+  font-size: 13px;
+}
+.docState,
+.refPicker em {
+  font-size: 13px;
+  font-style: normal;
+  white-space: nowrap;
+  border-radius: 8px;
+  padding: 4px 10px;
+  background: #f1f3f4;
+  color: #4a6262;
+}
+.docState.ready,
+.refPicker em {
+  background: #e3f5ef;
+  color: #046459;
+}
+.docState.failed {
+  color: #994310;
+  background: #fff2e7;
+}
+.kbBlank {
+  padding: 44px 12px;
+  text-align: center;
+}
+.kbHit {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+}
+.kbHit p {
+  margin: 8px 0 0;
+  line-height: 1.8;
+  font-size: 15px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.chooseRefs {
+  padding: 8px 0;
+  margin: 5px 0;
+  font-weight: 550;
+  font-size: 14px;
+  gap: 6px;
+}
+.refPicker,
+.sourcePanel {
+  margin-top: 16px;
+}
+.refPicker input[type="search"] {
+  padding: 11px 14px;
+}
+.refPicker label {
+  padding: 14px 8px;
+  cursor: pointer;
+  border-bottom: 1px solid #e5eeed;
+}
+.refPicker label span {
+  flex: 1;
+  overflow-wrap: anywhere;
+  font-size: 15px;
+}
+.refPicker label input {
+  accent-color: var(--teal);
+  width: 17px;
+  height: 17px;
+}
+.refPicker a {
+  font-size: 14px;
+  margin: 18px 0;
+}
+.refLink {
+  gap: 6px;
+  max-width: 100%;
+  font: 500 13px/1.5 system-ui;
+  background: #eaf6f3;
+  border-radius: 7px;
+  padding: 5px 9px;
+  margin-top: 8px;
+  white-space: nowrap;
+}
+.refLink span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.refLink:hover,
+.chooseRefs:hover {
+  text-decoration: underline;
+}
+dialog:has(.sourcePanel) {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  width: min(100%, 480px);
+  height: 100dvh;
+  max-height: 100dvh;
+  max-width: 100%;
+  border-radius: 0;
+  padding: 25px;
+}
+.sourcePanel small {
+  display: block;
+  margin: 8px 0 20px;
+}
+.sourcePage {
+  overflow-wrap: anywhere;
+  font: 17px/2 var(--serif);
+  white-space: pre-wrap;
+}
+.sourcePage mark {
+  background: #d9f3eb;
+  color: var(--ink);
+}
+@media (max-width: 640px) {
+  .kb {
+    padding-top: 22px;
+  }
+  .kb h1 {
+    font-size: 24px;
+  }
+  .kb header {
+    align-items: start;
+    flex-direction: column;
+  }
+  .kb header .secondary {
+    display: none;
+  }
+  .kbRows article {
+    gap: 7px;
+    padding: 14px 10px;
+  }
+  .kbRows article > svg {
+    display: none;
+  }
+  .kbRows h3 {
+    font-size: 15px;
+  }
+  .kb form {
+    gap: 6px;
+  }
+  .kb form input {
+    font-size: 14px;
+  }
+  .kb form .primary {
+    padding: 7px 12px;
+  }
+  .docState {
+    padding: 3px 6px;
+  }
+}

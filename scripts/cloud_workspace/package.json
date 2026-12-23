@@ -1,0 +1,6 @@
+{
+  "name": "h2yan-workspace-adapter",
+  "private": true,
+  "scripts": {"test": "node --test test.cjs", "build": "node build.mjs"},
+  "devDependencies": {"@electric-sql/pglite": "0.6.4"}
+}

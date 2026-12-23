@@ -1,0 +1,334 @@
+.writeStart {
+  margin-top: 12px;
+  width: 100%;
+  font-size: 15px;
+}
+.consentBody {
+  margin: 16px 0 24px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+.consentBody p,
+.scopeList > div {
+  margin: 10px 0;
+}
+.scopeList {
+  max-height: 210px;
+  overflow: auto;
+  padding: 0 15px;
+  background: #f6f9f8;
+  font-size: 14px;
+  border-radius: 10px;
+}
+.consentBody summary,
+.savedNote {
+  color: var(--teal);
+  font-weight: 600;
+}
+.consentBody label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+}
+.consentBody input {
+  accent-color: var(--teal);
+  margin-top: 4px;
+  flex: none;
+  width: 18px;
+  height: 18px;
+}
+.fee,
+.writeWarning {
+  padding: 12px 15px;
+  background: #fff6e8;
+  border-radius: 9px;
+  color: #854409;
+}
+.writer {
+  overflow-wrap: anywhere;
+}
+.writer h1 {
+  font-size: clamp(21px, 2.1vw, 30px);
+  letter-spacing: 0.02em;
+}
+.writer h2 {
+  font-size: 23px;
+}
+.writer h3,
+.revision h3 {
+  font-size: 17px;
+}
+.writer small,
+.downloadRow small {
+  display: block;
+  font-size: 13px;
+  color: #58716e;
+  line-height: 1.7;
+  margin-bottom: 6px;
+}
+.writer .primary,
+.writer .secondary,
+.openCatalog {
+  min-height: 40px;
+  font-size: 14px;
+  padding: 0 15px;
+  white-space: nowrap;
+  gap: 7px;
+}
+.bookTop,
+.chapterTitle,
+.workMeter,
+.reviewTools,
+.editRibbon,
+.bookActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.bookTop,
+.chapterTitle,
+.workMeter {
+  justify-content: space-between;
+}
+.bookTop {
+  margin-bottom: 18px;
+}
+.workMeter {
+  margin: 14px 0 22px;
+  color: #46635f;
+  font-size: 14px;
+}
+.workMeter strong {
+  color: var(--teal);
+}
+.workMeter progress {
+  width: 100%;
+  height: 5px;
+  border: 0;
+  border-radius: 3px;
+  background: #dce9e6;
+  accent-color: var(--teal);
+  overflow: hidden;
+}
+.workMeter progress::-webkit-progress-bar {
+  background: #dce9e6;
+}
+.workMeter progress::-webkit-progress-value {
+  background: var(--teal);
+}
+.readingDesk {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+}
+.catalog,
+.manuscript {
+  background: white;
+  border-radius: 14px;
+  border: 1px solid var(--rule);
+  min-width: 0;
+}
+.catalog {
+  padding: 18px 12px;
+}
+.catalog h2 {
+  font-size: 16px;
+  margin: 0 10px 14px;
+}
+.catalog nav button,
+.catalog nav a {
+  width: 100%;
+  gap: 10px;
+  min-height: 46px;
+  line-height: 1.6;
+  padding: 8px 10px;
+  text-align: left;
+  font-size: 14px;
+  border-radius: 7px;
+  color: #354846;
+  overflow-wrap: anywhere;
+}
+.catalog nav strong {
+  font-weight: 500;
+  flex: 1;
+}
+.catalog nav span {
+  color: #6a8580;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.catalog nav svg {
+  flex-shrink: 0;
+  color: #748580;
+}
+.catalog nav .done svg,
+.catalog nav .running svg {
+  color: #087766;
+}
+.catalog nav .failed svg {
+  color: #ad5218;
+}
+.catalog nav [aria-current],
+.catalog nav button:hover,
+.catalog nav a:hover {
+  color: #046658;
+  background: #e6f5f0;
+}
+.manuscript {
+  padding: clamp(20px, 3vw, 42px);
+  line-height: 1.9;
+}
+.chapterTitle {
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 20px;
+}
+.chapterTitle > div {
+  flex: 1;
+  min-width: 150px;
+}
+.passage {
+  margin: 26px 0;
+}
+.passage h3 {
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+.passage p,
+.revision p {
+  font: 17px/2 var(--serif);
+  color: #203432;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.passage textarea {
+  font: 16px/1.9 var(--serif);
+  width: 100%;
+  min-height: 150px;
+  border: 1px solid #b7ccc7;
+  border-radius: 8px;
+  padding: 12px;
+  resize: vertical;
+}
+.reviewTools {
+  border-top: 1px solid var(--rule);
+  padding-top: 17px;
+  gap: 10px 18px;
+  justify-content: flex-end;
+}
+.reviewTools .textbtn,
+.bookActions .textbtn {
+  font-size: 14px;
+  color: #33635a;
+}
+.editRibbon {
+  position: sticky;
+  top: 62px;
+  background: #fff;
+  justify-content: flex-end;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: 14px;
+}
+.editRibbon span {
+  margin-right: auto;
+  color: #58716e;
+}
+.writeWarning,
+.savedNote {
+  margin: 12px 0;
+}
+.openCatalog,
+.mobileCatalog {
+  display: none;
+}
+.fullBook article,
+.downloadRow,
+.revision {
+  padding: 22px 0 0;
+  margin-top: 18px;
+  border-top: 1px solid var(--rule);
+  scroll-margin-top: 80px;
+  overflow-wrap: anywhere;
+}
+.fullBook > small {
+  margin-top: 12px;
+}
+.fullBook article h2 {
+  font-size: 21px;
+  color: var(--teal);
+}
+.revision summary {
+  color: var(--teal);
+  font-weight: 600;
+}
+.revision h3 {
+  margin: 18px 0 6px;
+}
+.downloadRow small {
+  margin-top: 6px;
+}
+.downloadRow button {
+  color: var(--teal);
+}
+@container report (width < 790px) {
+  .readingDesk .catalog {
+    display: none;
+  }
+  .mobileCatalog {
+    display: block;
+    position: static;
+    border: 0;
+    padding: 8px 0;
+    max-height: 65dvh;
+    overflow: auto;
+  }
+  .openCatalog {
+    display: flex;
+    padding: 0;
+    color: var(--teal);
+    margin-bottom: 10px;
+  }
+}
+@media (max-width: 700px) {
+  .writer h2 {
+    font-size: 20px;
+  }
+  .bookTop,
+  .bookActions {
+    gap: 8px;
+  }
+  .bookTop .primary,
+  .chapterTitle .secondary,
+  .editRibbon .primary {
+    padding: 0 12px;
+  }
+  .workMeter {
+    display: grid;
+    gap: 8px;
+    font-size: 13px;
+  }
+  .editRibbon {
+    top: 56px;
+  }
+  .editRibbon span {
+    width: 100%;
+    font-size: 13px;
+  }
+  .passage p {
+    font-size: 16px;
+  }
+  .chapterTitle {
+    align-items: flex-start;
+  }
+  .consentBody {
+    font-size: 14px;
+  }
+  .bookActions {
+    margin-left: auto;
+  }
+  .reviewTools {
+    justify-content: flex-start;
+  }
+}

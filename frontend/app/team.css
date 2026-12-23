@@ -1,0 +1,148 @@
+.accountMenu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  background: #fff;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  box-shadow: 0 5px 24px #06232420;
+  width: 164px;
+  padding: 6px;
+  z-index: 15;
+}
+.accountMenu small {
+  display: block;
+  color: #526867;
+  border-bottom: 1px solid #e4efed;
+  padding: 8px 12px;
+}
+.account .accountMenu button {
+  position: static;
+  box-shadow: none;
+  border-radius: 8px;
+  min-height: 42px;
+  padding: 8px 12px;
+  width: 100%;
+}
+.teamRows {
+  border: 1px solid var(--edge);
+  border-radius: 15px;
+  background: white;
+}
+.teamRows article {
+  display: grid;
+  grid-template-columns: auto 1fr 110px auto;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 24px;
+}
+.teamRows article + article {
+  border-top: 1px solid #e8eeec;
+}
+.teamRows h3 {
+  font-weight: 600;
+}
+.teamRows small,
+.roleOptions small,
+.teamFoot {
+  font-size: 14px;
+  display: block;
+  color: #566968;
+  margin-top: 4px;
+}
+.memberRole {
+  font-size: 13px;
+  font-weight: 550;
+  border-radius: 7px;
+  padding: 5px 10px;
+  background: #f1f4f4;
+  color: #3b5653;
+  justify-self: start;
+}
+.memberRole.admin {
+  background: #e3f4fa;
+  color: #16546d;
+}
+.memberRole.super {
+  background: #d9f7eb;
+  color: #065c50;
+}
+.teamFoot,
+.docTools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.teamFoot {
+  margin-top: 18px;
+}
+.teamFoot svg {
+  flex-shrink: 0;
+}
+.roleOptions {
+  display: grid;
+  gap: 8px;
+  border: 0;
+}
+.roleOptions label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  padding: 12px;
+}
+.roleOptions label:has(input:checked) {
+  background: #f2fcf8;
+  border-color: var(--teal);
+}
+.roleOptions input {
+  accent-color: var(--teal);
+  width: 17px;
+  height: 17px;
+}
+.replaceFile {
+  max-width: 100%;
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+.replaceFile::file-selector-button {
+  background: #e7f5f0;
+  color: #07574b;
+  padding: 10px;
+  border-radius: 8px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+.docTools button,
+.teamRows button {
+  min-height: 42px;
+}
+.docTools button:last-child:not(:first-child) {
+  color: #973d2c;
+}
+@media (max-width: 680px) {
+  .teamRows article {
+    grid-template-columns: auto 1fr auto;
+    gap: 6px 12px;
+    padding: 15px;
+  }
+  .teamRows .avatar {
+    display: none;
+  }
+  .teamRows article > div {
+    grid-column: 1/-1;
+  }
+  .teamRows button {
+    grid-column: 3;
+  }
+  .kbRows article:has(.docTools) {
+    flex-wrap: wrap;
+  }
+  .docTools {
+    width: 100%;
+    justify-content: flex-end;
+    gap: 20px;
+  }
+}
